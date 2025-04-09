@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+        "target": "ES6",
+        "module": "esnext",
+        "moduleResolution": "node",
+        "outDir": "./dist",
+        "declaration": true,
+        "sourceMap": true,
+        "strict": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "skipLibCheck": false,
+        "types": ["node", "jest"],
+        "allowJs": true,
+        "resolveJsonModule": true
+    },
+    "include": ["src/**/*", "jest.config.js"],
+    "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
